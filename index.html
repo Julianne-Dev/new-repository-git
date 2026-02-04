@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delícias Caseiras da Suse - Bolos, Tortas e Doces Artesanais</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    
+    <header class="main-header">
+        <div class="container header-content">
+            <a href="./index.html" class="logo-link">
+                <img src="./img/img doce.png" alt="logo da confeitaria" class="logo">
+                <h1>Delícias Caseiras da Suse</h1>
+            </a>
+
+            <nav id="main-nav" class="nav-links">
+                <ul>
+                    <li><a href="./index.html">Início</a></li> 
+                    <li><a href="./produtos.html">Produtos</a></li>
+                    <li><a href="./sobre.html">Sobre Nós</a></li>
+                    <li><a href="#contato">Contato</a></li> 
+                    <li><a href="./login.html" class="btn-login">Minha Conta</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-label="Abrir Menu">&#9776;</button> 
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="st-principal hero-section"> 
+            <div class="container hero-content">
+                <h2>Bem-vindo à <span class="highlight">Delícias Caseiras da Suse!</span></h2> 
+                <p class="hero-text">
+                    Aqui, você encontrará os mais deliciosos bolos, tortas e doces feitos com
+                    amor e ingredientes frescos. 
+                    Nossa equipe está sempre pronta para criar algo especial para você!
+                </p>
+                <a href="./produtos.html" class="cta-button large">Ver Nossos Produtos</a> 
+            </div>
+        </section>
+
+        <section id="destaques" class="section-padding bg-light">
+            <div class="container">
+                <h3>Os Favoritos da Semana</h3>
+                <div class="product-grid">
+                    <article class="product-card">
+                        <img src="./img/bolo_chocolate.jpg" alt="Bolo de Chocolate">
+                        <h4>Bolo Vulcão de Chocolate</h4>
+                        <p>O mais vendido! Cobertura cremosa e massa fofinha.</p>
+                        <a href="./produtos.html#chocolate" class="btn-small">Ver Detalhes</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="./img/torta_limao.jpg" alt="Torta de Limão">
+                        <h4>Torta Mousse de Limão</h4>
+                        <p>Leve e refrescante, ideal para qualquer ocasião.</p>
+                        <a href="./produtos.html#limao" class="btn-small">Ver Detalhes</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="./img/brownie.jpg" alt="Brownie Gourmet">
+                        <h4>Brownie com Nozes</h4>
+                        <p>Casquinha crocante por fora e macio por dentro.</p>
+                        <a href="./produtos.html#brownie" class="btn-small">Ver Detalhes</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="encomendas" class="section-padding bg-primary-dark text-center">
+            <div class="container">
+                <h3>Tenha o Doce Perfeito no Seu Evento</h3>
+                <p>Personalize seu bolo ou encomende grandes quantidades para sua festa.</p>
+                <a href="./contatos.html" class="cta-button large inverted">Fazer uma Encomenda</a>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer id="contato" class="main-footer">
+        <div class="container footer-grid">
+            
+            <div class="footer-info">
+                <h4>Delícias Caseiras da Suse</h4>
+                <p>O sabor da tradição em sua mesa. Desde 2024, adoçando momentos especiais.</p>
+                <p>&#9990; (XX) XXXX-XXXX</p>
+                <p>&#9993; contato@deliciasdasuse.com.br</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Links Úteis</h4>
+                <ul>
+                    <li><a href="./politicaeprivacidade.html">Política de Privacidade</a></li>
+                    <li><a href="./termosdeuso.html">Termos de Uso</a></li>
+                    <li><a href="./contatos.html">Localização / Contatos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h4>Siga-nos</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a> 
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Delícias Caseiras da Suse. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script> 
+</body>
+
+</html>
